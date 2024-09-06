@@ -38,3 +38,21 @@
 
 # Community graphs
 * These will be implemented via cron jobs and gnuplot in the MVP; later, we can build this onto the solution, along with Quests and Communities, buddies, etc.
+
+# Questions
+* What type of auth do we want? Some options are username/password, email/password (with a separate display name), or some sort of magic login button (basically single-use passwords sent over email). I normally like the last one since it means we don't have to store passwords, but idk if Dreamhost has reliable email-sending capability.
+    - Suggested requirements: give *some* freedom to user on their displayed username; one username per email; unique userid that can be used in API queries; MVP should minimize the development cost. 
+    - Dreamhost is roughly reliable (sometimes there have been outages, but while running, it should be okay)
+    - I like the magic login button and OAuth with google or Facebook accounts if we can easily do these
+
+* How will this integrate with Quests in the future? I wonder if a Quest object should be part of the MVP with only one configured manually (Novel Quest: 50k words in November) while allowing people to overwrite their own goals
+    - I wanted to keep the MVP small; and if we have APIs with the data, we can provide graphs and such outside of the MVP without expanding it.
+
+* How can we send transactional emails (I think Dreamhost might offer an SMTP server?). The only ones in the MVP are password reset and email address verification emails
+    - Dreamhost does offer SMTP for sending mails
+* Does Dreamhost allow cron jobs?
+    - Yes
+
+* Is oauth an option to consider for user login as well? It also offloads password management and I know as a user, I'm more likely to hit an oauth button if I see one. 
+
+* The only other thing that jumps out to me in the MVP is having the start date of a project be the creation date. I know a lot of planners who would want to put a project in in advance of the challenge, and having a project graph/stat section show a start date as creation rather than when they intend to start probably wouldn't land.
