@@ -123,3 +123,8 @@
 
 * The only other thing that jumps out to me in the MVP is having the start date of a project be the creation date. I know a lot of planners who would want to put a project in in advance of the challenge, and having a project graph/stat section show a start date as creation rather than when they intend to start probably wouldn't land.
     - ok: allow a special start date
+
+# Next 
+* Get the basic tooling and framework up and running
+* Database schema (graphql would be similar)
+* Next Friday, 5 PM CDT 
