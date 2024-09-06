@@ -74,6 +74,10 @@
 * (later) **Code of Conduct** - Moderator's choice
 * Keep it PG-13 (visible note to users)
 
+# Tech stack
+* php framework: Laravel (a bit big), **Symphony** (huge but modular, DB-abstraction layer), Slim (an Express clone)
+* front-end: **react** (well-documented, really small; huge community), VUE (also small)
+
 # Questions
 * What type of auth do we want? Some options are username/password, email/password (with a separate display name), or some sort of magic login button (basically single-use passwords sent over email). I normally like the last one since it means we don't have to store passwords, but idk if Dreamhost has reliable email-sending capability.
     - Suggested requirements: give *some* freedom to user on their displayed username; one username per email; unique userid that can be used in API queries; MVP should minimize the development cost. Username should be case-insensitive 
