@@ -1,5 +1,5 @@
 ## User
-* id: ULID
+* id: ID
 * username: string (unique, case-insensitive, alphanumeric_-)
 * password: string (salted hash)
 * email: string (unique, valid email)
@@ -12,7 +12,7 @@
 * public: boolean
 
 ## Project
-* id: ULID
+* id: ID
 * user: fk(User)
 * created_at: datetime
 * edited_at: datetime
@@ -23,7 +23,7 @@
 * public: boolean (default to what the user's privacy setting is)
 
 ## ProjectGoal
-* id: ULID
+* id: ID
 * project: fk(Project)
 * type: string (support writing or editing in frontend)
 * units: string (default options: words, hours, days, pages, chapters)
@@ -33,13 +33,13 @@
 * edited_at: datetime
 
 ## ProjectGoalProgress
-* id: ULID
+* id: ID
 * goal: fk(ProjectGoal)
 * created_at: datetime
 * value: number (decimal, 0.00 precision)
 
 ## Report
-* id: ULID
+* id: ID
 * path: string (e.g. /user/test)
 * from_user: fk(User)
 * created_at: datetime
