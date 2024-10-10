@@ -18,7 +18,6 @@
 * user: fk(User)
 * created_at: datetime
 * edited_at: datetime
-
 * title: string
 * details: json {description, genre}
 * public: boolean (default to what the user's privacy setting is)
