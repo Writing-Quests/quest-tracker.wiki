@@ -20,4 +20,4 @@ The [Questy tracker](https://questy.writingquests.org) is in beta status for Nov
  - Multiple goals per project.
  - Privacy settings on the project level.
 
-Please feel free to submit any feedback either via GitHub issues or [our feedback form](https://questy.writingquests.org/feedback).
+Please feel free to submit any feedback either via [GitHub issues](https://github.com/Writing-Quests/quest-tracker/issues) or [our feedback form](https://questy.writingquests.org/feedback).
