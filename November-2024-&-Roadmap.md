@@ -19,7 +19,7 @@ The [Questy tracker](https://questy.writingquests.org) is in beta status for Nov
  - Introduction of third privacy level: friends only.
  - Multiple goals per project.
  - Privacy settings on the project level.
- - Public API keys to enable thirt-party integrations
+ - Public API keys to enable third-party integrations
  - Discord bot
  - Easier editing of progress updates
  - More data/graphs (at least a "units/day" graph)
