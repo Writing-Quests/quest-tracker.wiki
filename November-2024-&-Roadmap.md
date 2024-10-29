@@ -8,7 +8,7 @@ The [Questy tracker](https://questy.writingquests.org) is in beta status for Nov
  - Make your profile private or public.
     - Users cannot make a profile public until their email has been verified. 
     - Profile security settings flow to projects; if your profile is private, all projects are private.
- - Create projects with unique goal, start time, end time.
+ - Create projects with unique goal (in words or hours), start time, end time.
  - Update per-day progress toward that project goal, either for the current day or a date in the past.
  - Report public profiles and/or projects that engage in abuse or spam. 
 
@@ -19,5 +19,12 @@ The [Questy tracker](https://questy.writingquests.org) is in beta status for Nov
  - Introduction of third privacy level: friends only.
  - Multiple goals per project.
  - Privacy settings on the project level.
+ - Public API keys to enable thirt-party integrations
+ - Discord bot
+ - Easier editing of progress updates
+ - More data/graphs (at least a "units/day" graph)
+ - Badges
+ - Multiple goals per project
+ - View data/details of past projects
 
 Please feel free to submit any feedback either via [GitHub issues](https://github.com/Writing-Quests/quest-tracker/issues) or [our feedback form](https://questy.writingquests.org/feedback).
