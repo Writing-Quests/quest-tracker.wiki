@@ -1,0 +1,1 @@
+![Questy - the article - planning for 2025 H2](https://wq.writingquests.org/images/questy-the-articles.jpg)
